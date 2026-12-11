@@ -55,7 +55,7 @@ export function Header() {
         {/* Desktop Nav */}
         <nav
           aria-label="Main navigation"
-          className="hidden items-center gap-4 lg:flex xl:gap-6"
+          className="hidden items-center gap-3 lg:flex xl:gap-5"
         >
           {siteConfig.navLinks.map((link) => {
             const isActive =

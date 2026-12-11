@@ -116,6 +116,7 @@ export const siteConfig = {
     { label: "Ski School", href: "/ski-school" },
     { label: "Rentals", href: "/equipment-rental" },
     { label: "Gallery", href: "/gallery" },
+    { label: "Reviews", href: "/reviews" },
     { label: "Contact", href: "/contact" },
   ],
 };
@@ -323,7 +324,7 @@ export const galleryItems: GalleryItem[] = [
   },
   {
     id: "gallery-gondola-ride",
-    src: "/images/gallery-gondola-ride.webp",
+    src: "/images/gallery-gondola-ride.jpg",
     alt: "Gulmarg Gondola rising over snow-covered pine forests in Kashmir – Gulmarg Ski Mount Adventures",
     caption: "Gulmarg Gondola climb",
     category: "The Mountain",

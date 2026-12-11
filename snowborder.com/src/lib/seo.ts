@@ -3,6 +3,7 @@ import { siteConfig } from "@/data/site";
 import { faqs } from "@/data/faq";
 import type { SkiPackage } from "@/data/packages";
 import { teamMembers } from "@/data/team";
+import { computeReviewStats, customerReviews } from "@/data/reviews";
 
 interface PageSeoInput {
   title: string;
@@ -184,6 +185,41 @@ export function buildTeamSchema() {
           "@id": `${siteConfig.domain}/#organization`,
         },
         knowsAbout: [...member.qualifications, ...member.specialties],
+      },
+    })),
+  };
+}
+
+export function buildReviewsSchema() {
+  const stats = computeReviewStats(customerReviews);
+
+  return {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness", "SportsActivityLocation"],
+    "@id": `${siteConfig.domain}/#organization`,
+    name: siteConfig.fullName,
+    url: `${siteConfig.domain}/reviews`,
+    aggregateRating: {
+      "@type": "AggregateRating",
+      ratingValue: stats.averageRating.toFixed(1),
+      bestRating: "5",
+      worstRating: "1",
+      reviewCount: stats.totalCount,
+    },
+    review: customerReviews.map((rev) => ({
+      "@type": "Review",
+      name: rev.title,
+      reviewBody: rev.quote,
+      datePublished: rev.dateISO,
+      author: {
+        "@type": "Person",
+        name: rev.name,
+      },
+      reviewRating: {
+        "@type": "Rating",
+        ratingValue: rev.rating,
+        bestRating: "5",
+        worstRating: "1",
       },
     })),
   };

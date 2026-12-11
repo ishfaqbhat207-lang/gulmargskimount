@@ -513,7 +513,7 @@ export const packages: SkiPackage[] = [
     oldPrice: null,
     startingPrice: "INR 4,500",
     popular: false,
-    image: "/images/gallery-gondola-ride.webp",
+    image: "/images/gallery-gondola-ride.jpg",
     imageAlt:
       "Gulmarg Gondola and summer valley exploration in Kashmir – Gulmarg Ski Mount Adventures",
     summary:

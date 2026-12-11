@@ -260,7 +260,7 @@ export const activities: Activity[] = [
       "Scenic cable car rides up to Kongdori and Apharwat Phase 2 for sweeping Himalayan views.",
     fullDescription:
       "We help visitors coordinate Gulmarg Gondola timings, tickets, and guided walks from Phase 1 (Kongdori) and Phase 2 (Apharwat) for panoramic views across Kashmir.",
-    image: "/images/gallery-gondola-ride.webp",
+    image: "/images/gallery-gondola-ride.jpg",
     imageAlt:
       "Gulmarg Gondola cable car scenic ride – Gulmarg Ski Mount Adventures",
     iconName: "CableCar",

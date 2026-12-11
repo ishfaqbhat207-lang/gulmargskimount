@@ -209,6 +209,15 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/reviews"
+                  prefetch={false}
+                  className="transition-colors hover:text-[#F2551D]"
+                >
+                  Customer Reviews
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/packages"
                   prefetch={false}
                   className="transition-colors hover:text-[#F2551D]"

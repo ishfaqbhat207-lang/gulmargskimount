@@ -23,7 +23,7 @@ export function FaqEnquirySection() {
         {/* Left: FAQ Accordion */}
         <Reveal className="lg:col-span-6">
           <p className="font-mono-label text-[11px] font-semibold uppercase tracking-[0.18em] text-[#C94112]">
-            (08) FAQ
+            (09) FAQ
           </p>
           <h2
             id="faq-heading"

@@ -9,6 +9,7 @@ import { TeamSection } from "@/components/home/TeamSection";
 import { PracticalSection } from "@/components/home/PracticalSection";
 import { GallerySection } from "@/components/home/GallerySection";
 import { BeyondSlopesSection } from "@/components/home/BeyondSlopesSection";
+import { ReviewsSection } from "@/components/home/ReviewsSection";
 import { FaqEnquirySection } from "@/components/home/FaqEnquirySection";
 
 export default function HomePage() {
@@ -25,6 +26,7 @@ export default function HomePage() {
       <PracticalSection />
       <GallerySection />
       <BeyondSlopesSection />
+      <ReviewsSection />
       <FaqEnquirySection />
     </>
   );

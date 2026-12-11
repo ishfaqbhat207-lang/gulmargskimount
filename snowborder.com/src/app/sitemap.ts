@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/ski-school",
     "/equipment-rental",
     "/gallery",
+    "/reviews",
     "/contact",
     "/cancellation-policy",
     "/privacy-policy",
